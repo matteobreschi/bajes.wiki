@@ -8,14 +8,18 @@ running the command
 bajes_pipe.py config.ini
 ```
 For the full options available for the configuration file see [config_example](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/docs/config_example.ini).
+
 In general, the pipeline includes specific functionalities for the GW events 
 released with [GWTC-1](https://dcc.ligo.org/LIGO-P1800307/public), such as power spectral densities and calibration envelopes.
-For these events, the user can used the specific flag, e.g. `event=GW150914` in the `[gw-data]` section. For the events that are not included in GWTC-1, the user has to specify the correct GPS time `t-gps` consistently with [GWOSC](https://www.gw-openscience.org/). 
+For these events, the user can used the specific flag, e.g. `event=GW150914` in the `[gw-data]` section. 
+
+For the events that are not included in GWTC-1, the user has to specify the correct GPS time `t-gps` consistently with [GWOSC](https://www.gw-openscience.org/). 
 We recall that the nominal GPS time corresponds to the central value of the analyzed time axis.
 Moreover, for these events,
 the user has to provide the related data, e.g. power spectral densities.
 *bajes* includes a functionality, i.e. [`evaluate_psd`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/bajes/obs/gw/noise.py#L6),
 for the PSD estimation based Welch's method.
+
 The available detecors are:
 * `H1` for LIGO Hanford
 * `L1` for LIGO Livingston
@@ -29,7 +33,8 @@ The available detecors are:
 
 ## Results
 
-The final output of the *bajes* GW pipeline is a `summary.hdf5`. The file can be converted to a dictionary using the function [`bajes.pipe.load_dict_from_hdf5`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/bajes/pipe/__init__.py#L208).
+The final output of the *bajes* GW pipeline is a `summary.hdf5` that can be converted to a dictionary using the function [`bajes.pipe.load_dict_from_hdf5`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/bajes/pipe/__init__.py#L208).
+
 The output summary contains the following keys:
 * `parameters`: parameter space information
     * `names` : list of parameters names
