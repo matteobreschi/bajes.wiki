@@ -76,7 +76,7 @@ python -m bajes -p prior.ini -l like.py -o ./outdir/
 ```
 where the command `-o` points to the output directory.
 The full list of arguments can be found typing `python -m bajes --help`.
-Visit [`inf_tutorial`](https://git.tpi.uni-jena.de/mbreschi/bajes/-/blob/master/docs/inf_tutorial.ipynb) for more details.
+Visit [`inf_tutorial`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/docs/inf_tutorial.ipynb) for more details.
 
 ## The gravitational-wave pipeline
 
@@ -86,14 +86,14 @@ running the command
 ```
 bajes_pipe.py config.ini
 ```
-For the full options available for the configuration file see [config_example](https://git.tpi.uni-jena.de/mbreschi/bajes/-/blob/master/docs/config_example.ini).
+For the full options available for the configuration file see [config_example](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/docs/config_example.ini).
 In general, the pipeline includes specific functionalities for the GW events 
 released with [GWTC-1](https://dcc.ligo.org/LIGO-P1800307/public), such as power spectral densities and calibration envelopes.
 For these events, the user can used the specific flag, e.g. `event=GW150914` in the `[gw-data]` section. For the events that are not included in GWTC-1, the user has to specify the correct GPS time `t-gps` consistently with [GWOSC](https://www.gw-openscience.org/). 
 We recall that the nominal GPS time corresponds to the central value of the analyzed time axis.
 Moreover, for these events,
 the user has to provide the related data, e.g. power spectral densities.
-*bajes* includes a functionality, i.e. [`evaluate_psd`](https://git.tpi.uni-jena.de/mbreschi/bajes/-/blob/master/bajes/obs/gw/noise.py#L6),
+*bajes* includes a functionality, i.e. [`evaluate_psd`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/bajes/obs/gw/noise.py#L6),
 for the PSD estimation based Welch's method.
 The available detecors are:
 * `H1` for LIGO Hanford
@@ -107,7 +107,7 @@ The available detecors are:
 * `CE-North` and `CE-South` for the updated fiducial locations of Cosmic Explorer. The corresponding fiducial design ASD can be selected using the flags: `CE-North-40`, `CE-North-20`, `CE-North-lf`, `CE-North-pm`, and analogously for `CE-South`.
 
 
-The final output of the *bajes* GW pipeline is a `summary.hdf5`. The file can be converted to a dictionary using the function [`bajes.pipe.load_dict_from_hdf5`](https://git.tpi.uni-jena.de/mbreschi/bajes/-/blob/master/bajes/pipe/__init__.py#L208).
+The final output of the *bajes* GW pipeline is a `summary.hdf5`. The file can be converted to a dictionary using the function [`bajes.pipe.load_dict_from_hdf5`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/bajes/pipe/__init__.py#L208).
 The output summary contains the following keys:
 * `parameters`: parameter space information
     * `names` : list of parameters names
