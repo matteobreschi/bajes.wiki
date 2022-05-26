@@ -2,6 +2,8 @@ The user might be interested in running a parameter estimation job
 providing a customized likelihood and prior.
 In *bajes* this is possible employing the `main` routine.
 
+## Specify the prior 
+
 The user should write a `prior.ini` file
 containing the information associated to every 
 parameter, e.g.
@@ -45,6 +47,8 @@ while `x3` has a customized prior distribution.
 With the option `prior=custom`, 
 the routine will inspect the `like.py` file for a `log_prior_{parameter-name}` method.
 
+## Define the likelihood
+
 Then, the user can write a customized likelihood in a `like.py` file
 defining a standard Python method. The function should be named `log_like`
 and it should take a single argument corrisponding to a parameter dictionary. 
@@ -63,6 +67,8 @@ Note that the `like.py` contains also the method for the prior of `x3`,
 named `log_prior_x3` and
 requested by the argument `prior=custom`.
 In this case the prior method is expected to receive a float number. 
+
+## Parameter estimation
 
 Given the `prior.ini` and `like.py` files, 
 the parameter estimation run can be submitted with the command 
