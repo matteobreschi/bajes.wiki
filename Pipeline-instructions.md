@@ -1,8 +1,6 @@
 In this page, we show how to setup a customized inference and how to use
 the pipeline for gravitational-wave data supplied together with the *bajes* package.
 
-[[_TOC_]]
-
 ## Customized inference
 
 The user might be interested in running a parameter estimation job
