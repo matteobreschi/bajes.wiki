@@ -31,7 +31,7 @@ The available detecors are:
 * `CE` for the fiducial location of Cosmic Explorer
 * `CE-North` and `CE-South` for the updated fiducial locations of Cosmic Explorer. The corresponding fiducial design ASD can be selected using the flags: `CE-North-40`, `CE-North-20`, `CE-North-lf`, `CE-North-pm`, and analogously for `CE-South`.
 
-## Results
+## Read the results
 
 The final output of the *bajes* GW pipeline is a `summary.hdf5` that can be converted to a dictionary using the function [`bajes.pipe.load_dict_from_hdf5`](https://github.com/matteobreschi/bajes/blob/stable/v0.2.2/bajes/pipe/__init__.py#L208).
 
