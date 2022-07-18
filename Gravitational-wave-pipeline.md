@@ -51,7 +51,7 @@ The output summary contains the following keys:
             * `series` : data in time-domain
             * `freq` : frequency axis
             * `spectrum` : spectrum in frequency-domain
-    * noise : information on the PSD
+    * `noise` : information on the PSD
         * detector ifo, e.g. `H1` [one entry for each detector]
             * `freq` : frequency axis
             * `spectrum` : amplitude spectral density
